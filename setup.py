@@ -1,8 +1,8 @@
 import setuptools
 
-AUTHOR=""
-AUTHOR_EMAIL=""
-URL=""
+AUTHOR="Kwangryeol Park"
+AUTHOR_EMAIL="pkr7098@gmail.com"
+URL="https://github.com/KwangryeolPark/"
 
 with open('README.md', 'r') as f:
     long_description = f.read()
